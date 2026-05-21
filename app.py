@@ -54,15 +54,15 @@ df = load_data()
 def load_models():
 
     prophet_model = joblib.load(
-        "model/prophet_model.pkl"
+        "models/prophet_model.pkl"
     )
 
     kmeans_model = joblib.load(
-        "model/kmeans_segmentation.pkl"
+        "models/kmeans_segmentation.pkl"
     )
 
     churn_model = joblib.load(
-        "model/churn_model.pkl"
+        "models/churn_model.pkl"
     )
 
     return prophet_model, kmeans_model, churn_model
@@ -214,7 +214,7 @@ elif page == "📈 Demand Forecasting":
     st.header("Demand Forecasting")
 
     forecast_df = pd.read_csv(
-        "report/30_day_forecast.csv"
+        "reports/30_day_forecast.csv"
     )
 
     st.subheader("30-Day Forecast")
@@ -251,7 +251,7 @@ elif page == "👥 Customer Segmentation":
     st.header("Customer Segmentation")
 
     segment_df = pd.read_csv(
-        "report/customer_segments.csv"
+        "reports/customer_segments.csv"
     )
 
     st.subheader("Customer Segments")
@@ -307,7 +307,7 @@ elif page == "⚠️ Churn Prediction":
     st.header("Customer Churn Prediction")
 
     churn_df = pd.read_csv(
-        "report/churn_predictions.csv"
+        "reports/churn_predictions.csv"
     )
 
     st.subheader("Churn Distribution")
@@ -349,7 +349,7 @@ elif page == "📦 Inventory Optimization":
     st.header("Inventory Optimization")
 
     inventory_df = pd.read_csv(
-        "report/inventory_optimization.csv"
+        "reports/inventory_optimization.csv"
     )
 
     st.subheader("Inventory Status")
@@ -500,7 +500,7 @@ elif page == "📉 Model Evaluation":
     st.subheader("📦 Inventory Optimization Metrics")
 
     inventory_df = pd.read_csv(
-        "report/inventory_optimization.csv"
+        "reports/inventory_optimization.csv"
     )
 
     low_stock = (
